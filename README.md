@@ -9,7 +9,7 @@
 [이미지를 클릭하시면 유튜브로 이동합니다]
 
 📦 **실행 파일 다운로드**  
-- Google Drive: [Hamster Arcade 실행 파일.zip](https://drive.google.com/file/d/1Lu2VJsuBBGU0uNuLLYVi16sRAkAOqXg2/view?usp=sharing)  
+- Google Drive: [Hamster Arcade 실행 파일.zip](https://drive.google.com/file/d/1xEtaq_M8R-8C1LrLwHGftbG7m4bfNv6X/view?usp=sharing)  
   - 압축 해제 후 `Hamster Arcade.exe` 실행
 ---
 
